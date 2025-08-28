@@ -1,0 +1,10 @@
+```python
+import random
+
+numbers = [random.randint(1, 100) for _ in range(10)]
+filtered_numbers = [num for num in numbers if num % 2 == 0]
+
+even_sum = sum(filtered_numbers)
+print("Even numbers in the list:", filtered_numbers)
+print("Sum of even numbers:", even_sum)
+```
